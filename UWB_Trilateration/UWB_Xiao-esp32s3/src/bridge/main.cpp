@@ -6,7 +6,7 @@
 // Every WebSocket text message is forwarded to the PC through Serial.
 
 static const char* AP_SSID = "UWB_BRIDGE";
-static const char* AP_PASS = "uwbbridge123";
+static const char* AP_PASS = "CHANGE_ME_123";
 static constexpr uint16_t WS_PORT = 81;
 
 WebSocketsServer webSocket(WS_PORT);
