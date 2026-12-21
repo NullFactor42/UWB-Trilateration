@@ -50,7 +50,7 @@ python -m pip install --upgrade pyserial
 ### List available serial ports
 
 ```bash
-python uwb_capture.py --list-ports
+python uwb_serial_capture.py --list-ports
 ```
 
 Example output:
@@ -62,13 +62,13 @@ COM5: USB Serial Device [USB VID:PID=303A:1001]
 ### Start a capture session
 
 ```bash
-python uwb_capture.py --port COM5
+python uwb_serial_capture.py --port COM5
 ```
 
 On Linux, the serial port may look like:
 
 ```bash
-python uwb_capture.py --port /dev/ttyACM0
+python uwb_serial_capture.py --port /dev/ttyACM0
 ```
 
 The default serial configuration is:
@@ -120,37 +120,37 @@ No parity
 ### Capture for 60 seconds
 
 ```bash
-python uwb_capture.py --port COM5 --duration 60
+python uwb_serial_capture.py --port COM5 --duration 60
 ```
 
 ### Capture 1000 packets
 
 ```bash
-python uwb_capture.py --port COM5 --max-packets 1000
+python uwb_serial_capture.py --port COM5 --max-packets 1000
 ```
 
 ### Use a custom session name
 
 ```bash
-python uwb_capture.py --port COM5 --session-name indoor_test_01
+python uwb_serial_capture.py --port COM5 --session-name indoor_test_01
 ```
 
 ### Store files in a custom directory
 
 ```bash
-python uwb_capture.py --port COM5 --output-dir measurements
+python uwb_serial_capture.py --port COM5 --output-dir measurements
 ```
 
 ### Silent capture
 
 ```bash
-python uwb_capture.py --port COM5 --quiet
+python uwb_serial_capture.py --port COM5 --quiet
 ```
 
 ### Combined example
 
 ```bash
-python uwb_capture.py \
+python uwb_serial_capture.py \
     --port COM5 \
     --baud 115200 \
     --session-name distance_test_300cm \
@@ -350,7 +350,7 @@ Check that:
 Run:
 
 ```bash
-python uwb_capture.py --list-ports
+python uwb_serial_capture.py --list-ports
 ```
 
 ### Permission denied on Linux
