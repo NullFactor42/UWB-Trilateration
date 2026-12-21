@@ -108,5 +108,5 @@ step, but it does not modify individual anchor weights.
 - `include/config/ProcessingConfig.h`: correction, near-field, variance, and RSSI constants.
 - `include/config/SolverConfig.h`: robust weighting and geometry stabilization constants.
 - `include/config/AnchorConfig.h`: anchor coordinates and physical-module scales.
-- `src/AnchorProcessor.cpp`: correction and base weight calculation.
-- `src/PositionSolver.cpp`: robust weights, geometry quality, and LM damping.
+- `src/tag/AnchorProcessor.cpp`: correction and base weight calculation.
+- `src/tag/PositionSolver.cpp`: robust weights, geometry quality, and LM damping.
