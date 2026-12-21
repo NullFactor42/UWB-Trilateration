@@ -13,17 +13,17 @@ static const char* const ADDRESS[SystemLimits::MAX_ANCHORS] = {
 };
 
 static const float X_CM[SystemLimits::MAX_ANCHORS] = {
-  -109.7f,
-   109.7f,
-   109.7f,
-  -109.7f
+  -210.0f,
+  -210.0f,
+   210.0f,
+   210.0f
 };
 
 static const float Y_CM[SystemLimits::MAX_ANCHORS] = {
-  -69.9f,
-  -69.9f,
-   69.9f,
-   69.9f
+   120.0f,
+  -120.0f,
+  -120.0f,
+   120.0f
 };
 
 // Optional per-module correction applied after the shared distance model.

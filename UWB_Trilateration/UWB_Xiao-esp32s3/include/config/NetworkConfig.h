@@ -5,7 +5,7 @@
 namespace NetworkConfig {
 
 constexpr char WIFI_SSID[] = "UWB_BRIDGE";
-constexpr char WIFI_PASSWORD[] = "uwbbridge123";
+constexpr char WIFI_PASSWORD[] = "CHANGE_ME_123";
 
 constexpr char WEBSOCKET_HOST[] = "192.168.4.1";
 constexpr uint16_t WEBSOCKET_PORT = 81;
