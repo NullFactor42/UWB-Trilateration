@@ -5,14 +5,14 @@
 
 namespace TestModeConfig {
 
-constexpr uint16_t SAMPLE_COUNT = 1000;
+constexpr uint16_t SAMPLE_COUNT = 100;
 
 // Select the anchors used exclusively by test mode.
 static const bool ENABLED_ANCHORS[SystemLimits::MAX_ANCHORS] = {
-  false,
   true,
-  false,
-  false
+  true,
+  true,
+  true
 };
 
 }  // namespace TestModeConfig
