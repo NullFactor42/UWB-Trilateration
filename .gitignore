@@ -1,0 +1,14 @@
+.pio/
+.vscode/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.DS_Store
+Thumbs.db
+
+# Local measurement outputs
+UWB_Trilateration/Python/data/
+UWB_Trilateration/Python/measurements/
+*.jsonl
+*.csv
