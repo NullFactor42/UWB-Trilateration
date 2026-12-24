@@ -102,3 +102,21 @@ The capture script stores telemetry in JSONL and per-anchor sample data in CSV. 
 ## Experimental data
 
 The capture script saves measurement and telemetry files locally. Experimental datasets are not distributed with this repository. Keep generated data in the local output directories, outside version control.
+
+## Project background
+
+This project was developed as part of a professional engineering internship at LabSens DY, Pontificia Universidad Católica de Valparaíso (PUCV), Chile, under the supervision of Prof. Daniel Yunge.
+
+The repository documents the implementation of a UWB-based positioning system, including embedded firmware, nonlinear position estimation, measurement processing and telemetry tools.
+
+## Acknowledgements
+
+- LabSens DY — Pontificia Universidad Católica de Valparaíso.
+- Prof. Daniel Yunge — Project supervision.
+- Project collaborators who contributed to the development and experimental validation of the system.
+
+## License and intellectual property
+
+This repository is publicly available with permission for publication.
+
+No open-source license has been granted at this time. Public availability does not imply authorization to reproduce, modify, redistribute or commercially exploit the software beyond applicable legal rights.
